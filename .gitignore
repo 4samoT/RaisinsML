@@ -1,0 +1,28 @@
+cat << 'EOF' > .gitignore
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary / lock files
+*~
+*.swp
+*.swo
+.~lock.*
+
+# R specific
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# RStudio
+*.Rproj
+
+# Logs
+*.log
+
+# Cache / temp
+cache/
+tmp/
+EOF
